@@ -85,6 +85,15 @@ A focused registration example against Automation Exercise, using a Page Object,
 
 This is a development portfolio project. Automated tests need to be updated to match the app, and deployment security rules need independent validation before production use.
 
+## Get in touch
+
+Open to QA, test automation and software quality roles, including international teams.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/leonardo-dimas-5a23251bb/"><img src="https://img.shields.io/badge/LinkedIn-Leonardo%20Dimas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Leonardo Dimas"></a>
+  <a href="mailto:leonardo.dimasdh@gmail.com"><img src="https://img.shields.io/badge/Email-leonardo.dimasdh%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: leonardo.dimasdh@gmail.com"></a>
+</p>
+
 ---
 
 <p align="center"><strong>Clear requirements. Reproducible evidence. Informed releases.</strong></p>

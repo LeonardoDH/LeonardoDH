@@ -75,6 +75,15 @@ Exemplo focado de cadastro no Automation Exercise com Page Object, e-mail gerado
 
 É um projeto de portfólio de desenvolvimento. Os testes automatizados precisam acompanhar o aplicativo, e as regras de segurança implantadas precisam de validação independente antes de uso em produção.
 
+## Contato
+
+Aberto a oportunidades em QA, automação de testes e qualidade de software, incluindo times internacionais.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/leonardo-dimas-5a23251bb/"><img src="https://img.shields.io/badge/LinkedIn-Leonardo%20Dimas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Leonardo Dimas"></a>
+  <a href="mailto:leonardo.dimasdh@gmail.com"><img src="https://img.shields.io/badge/Email-leonardo.dimasdh%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: leonardo.dimasdh@gmail.com"></a>
+</p>
+
 ---
 
 <p align="center"><strong>Requisitos claros. Evidências reproduzíveis. Entregas bem informadas.</strong></p>
